@@ -1,0 +1,13 @@
+{
+  "note": "Illustrative synthetic sample; not a real API observation",
+  "latitude": 22.5726,
+  "longitude": 88.3639,
+  "timezone": "Asia/Kolkata",
+  "current": {
+    "time": "2026-12-25T10:00",
+    "interval": 900,
+    "temperature_2m": 20.0,
+    "relative_humidity_2m": 75,
+    "rain": 0.0
+  }
+}
